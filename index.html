@@ -403,7 +403,7 @@
     <section class="stats">
 
         <div class="stat">
-            <strong>12</strong>
+            <strong id="test-count">15</strong>
             <span>测试结果</span>
         </div>
 
@@ -882,6 +882,7 @@
             card.href = route(index);
             return test;
         });
+        document.getElementById("test-count").textContent = String(tests.length);
         let active = -1;
         let frame = null;
         let returnFocus = start;
