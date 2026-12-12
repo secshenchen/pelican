@@ -17,3 +17,4 @@
 
 - [TEST 13：GPT 6.3 Astra · Ultra](https://secshenchen.github.io/pelican/#test-13)
 - [TEST 14：GPT 6.3 Astra · Ultra · 雨夜](https://secshenchen.github.io/pelican/#test-14)
+- [TEST 15：GPT 6.3 Astra · Ultra · 雨夜修复版1](https://secshenchen.github.io/pelican/#test-15)
